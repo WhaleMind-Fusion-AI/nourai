@@ -2,6 +2,10 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:2C5364,100:D4AF37&height=200&section=header&text=NOURAI&fontSize=64&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=The%20Autonomous%20Commerce%20Platform&descSize=20&descAlignY=58" alt="NOURAI" width="100%" />
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/WhaleMind-Fusion-AI/.github/main/profile/assets/nourai-logo.jpg" alt="NOURAI logo" width="220" />
+</p>
+
 <h3 align="center">A world-class smart store that runs itself —<br/>from A to Z, with zero human intervention.</h3>
 
 <p align="center">
